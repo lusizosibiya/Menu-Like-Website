@@ -1,0 +1,44 @@
+* {
+    text-decoration: none;
+}
+
+.navbar {
+    background-color: #fefcf4;
+    font-family: calibri, sans-serif;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.navdiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: cursive;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo a {
+    color: #004440;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.logo a:hover {
+    color: rgb(49, 28, 12);
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+}
+
+li a {
+    color: rgb(99, 56, 24);
+    font-size: 18px;
+    font-weight: semi-bold;
+    margin-right: 25px;
+}
